@@ -18,4 +18,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/rathikasrisk1811-tech/Leetcode_Solutions/tree/master/0189-rotate-array) |
+| [0392-is-subsequence](https://github.com/rathikasrisk1811-tech/Leetcode_Solutions/tree/master/0392-is-subsequence) |
+## String
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/rathikasrisk1811-tech/Leetcode_Solutions/tree/master/0392-is-subsequence) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/rathikasrisk1811-tech/Leetcode_Solutions/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
