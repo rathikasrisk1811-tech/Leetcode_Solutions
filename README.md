@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rathikasrisk1811-tech/Leetcode_Solutions/tree/master/0001-two-sum) |
+| [0055-jump-game](https://github.com/rathikasrisk1811-tech/Leetcode_Solutions/tree/master/0055-jump-game) |
 | [0189-rotate-array](https://github.com/rathikasrisk1811-tech/Leetcode_Solutions/tree/master/0189-rotate-array) |
 ## Hash Table
 |  |
@@ -27,5 +28,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/rathikasrisk1811-tech/Leetcode_Solutions/tree/master/0055-jump-game) |
 | [0392-is-subsequence](https://github.com/rathikasrisk1811-tech/Leetcode_Solutions/tree/master/0392-is-subsequence) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/rathikasrisk1811-tech/Leetcode_Solutions/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
